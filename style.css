@@ -21,17 +21,24 @@ body {
     font-size: 20px;
     cursor: pointer;
     border-radius: 50%;
-    border: none;
+    border: 1px solid rgb(200, 200, 200);
+
+    transition: all 0.12s ease;
 }
 
 .button.call {
     background-color: #2ecc71;
     color: #fff;
+    border: none;
 }
 
 .button.call svg {
-    width: 45px;
+    width: 35px;
     transform: translateY(2px);
+}
+
+.button:active {
+    transform: scale(0.95);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -43,5 +50,6 @@ body {
     .button {
         background-color: rgba(50, 50, 50);
         color: white;
+        border: 1px solid rgb(100, 100, 100);
     }
 }
